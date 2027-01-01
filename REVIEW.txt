@@ -1,0 +1,6 @@
+DIA SANAT Finance F6 - independent source review
+See REVISION for the exact commit. The included dist/owner/index.js matches the deployed Worker.
+Use Node 24. Run npm ci, npm run build, then RUN_WORKER=1 npm test.
+Use npm run build:owner for the Cloudflare bundle. All three ordered SQL migrations are included.
+The legacy adapter is a test fixture. No real ledger, live database binding, password or API credentials are included.
+Use wrangler.example.toml only with a separate disposable database.

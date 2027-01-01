@@ -1,0 +1,14 @@
+no_bundle = true
+name = "dia-sanat-finance"
+main = "dist/owner/index.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+preview_urls = false
+[vars]
+APP_ORIGIN = "https://dia-sanat-finance.REPLACE.workers.dev"
+LEDGER_MODE = "verify"
+[[d1_databases]]
+binding = "DB"
+database_name = "dia-sanat-finance"
+database_id = "REPLACE_WITH_D1_UUID"
+migrations_dir = "dist/migrations"

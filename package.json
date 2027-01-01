@@ -1,0 +1,28 @@
+{
+  "name": "dia-finance",
+  "private": true,
+  "type": "module",
+  "version": "2.0.6-f.6",
+  "scripts": {
+    "db:generate": "drizzle-kit generate",
+    "build": "node scripts/build.mjs",
+    "test": "node --test --test-isolation=none test/*.test.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build:owner": "node scripts/build.mjs --portable"
+  },
+  "dependencies": {
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "drizzle-kit": "0.31.10",
+    "drizzle-orm": "0.45.2",
+    "esbuild": "0.28.0",
+    "jsdom": "26.1.0",
+    "miniflare": "4.20260515.0"
+  },
+  "overrides": {
+    "miniflare": {
+      "sharp": "0.35.4"
+    }
+  }
+}
